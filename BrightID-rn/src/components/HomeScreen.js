@@ -49,7 +49,7 @@ export default class HomeScreen extends React.Component {
 										text: "Sure",
 										onPress: async () => {
 											try {
-												navigation.navigate("Auth");
+												navigation.navigate("Onboarding");
 												await AsyncStorage.flushGetRequests();
 												await AsyncStorage.removeItem("userData");
 												store.dispatch(removeUserData());
@@ -133,14 +133,13 @@ const styles = StyleSheet.create({
 		justifyContent: "space-between"
 	},
 	name: {
-		fontSize: 33,
+		fontSize: 30,
 		fontWeight: "300",
 		marginTop: 7,
 		textAlign: "center",
-		shadowColor: "#000",
-		shadowOffset: { width: 0, height: 0 },
-		shadowOpacity: 0.4,
-		shadowRadius: 1.9
+		shadowColor: "rgba(0,0,0,0.32)",
+		shadowOffset: { width: 0, height: 2 },
+		shadowRadius: 4
 	},
 	user: {
 		marginTop: 20,

@@ -1,10 +1,17 @@
 // @flow
 
 import * as React from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import {
+  FlatList,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
+} from 'react-native';
 import { connect } from 'react-redux';
 import SearchGroups from './SearchGroups';
 import EligibleGroupCard from './EligibleGroupCard';
+import CurrentGroupCard from './CurrentGroupCard';
 
 /**
  * Connection screen of BrightID
@@ -38,13 +45,12 @@ class ConnectionsScreen extends React.Component<Props> {
         .replace(/\s/g, '')
         .includes(this.props.searchParam.toLowerCase().replace(/\s/g, '')),
     );
-
   render() {
     return (
       <View style={styles.container}>
         <SearchGroups />
         <View style={styles.eligibleContainer}>
-          <Text style={styles.eligibleTitle}>ELIGIBLE</Text>
+          <Text style={styles.groupTitle}>ELIGIBLE</Text>
           <EligibleGroupCard
             names={['Sherry', 'Melissa', 'Bob']}
             trustScore="91.7"
@@ -56,6 +62,17 @@ class ConnectionsScreen extends React.Component<Props> {
             </Text>
           </TouchableOpacity>
         </View>
+        <View style={styles.currentContainer}>
+          <Text style={styles.groupTitle}>CURRENT</Text>
+          <View style={styles.currentGroupRow}>
+            <CurrentGroupCard
+              name="Whisler Crew"
+              trustScore="94.5"
+              left={true}
+            />
+            <CurrentGroupCard name="Hawaii Fam" trustScore="92.5" />
+          </View>
+        </View>
       </View>
     );
   }
@@ -64,7 +81,7 @@ class ConnectionsScreen extends React.Component<Props> {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fdfdfd',
+    backgroundColor: '#f9f9f9',
     alignItems: 'center',
     flexDirection: 'column',
     justifyContent: 'flex-start',
@@ -78,7 +95,7 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 2 },
     shadowRadius: 4,
   },
-  eligibleTitle: {
+  groupTitle: {
     fontFamily: 'ApexNew-Book',
     fontSize: 18,
     paddingTop: 5,
@@ -96,6 +113,21 @@ const styles = StyleSheet.create({
     fontFamily: 'ApexNew-Medium',
     fontSize: 18,
     color: '#4A8FE6',
+  },
+  currentContainer: {
+    backgroundColor: '#fff',
+    marginTop: 9,
+    width: '100%',
+    alignItems: 'center',
+    shadowColor: 'rgba(0,0,0,0.32)',
+    shadowOffset: { width: 0, height: 2 },
+    shadowRadius: 4,
+  },
+  currentGroupRow: {
+    width: '100%',
+    flexDirection: 'row',
+    // alignItems: 'flex-start',
+    // justifyContent: 'flex-start',
   },
 });
 

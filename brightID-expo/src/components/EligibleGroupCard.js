@@ -4,7 +4,7 @@ import * as React from 'react';
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { connect } from 'react-redux';
 import Feather from 'react-native-vector-icons/Feather';
-import GroupAvatar from './GroupAvatar';
+import GroupAvatar from './EligibleGroupAvatar';
 
 /**
  * Connection Card in the Connections Screen
@@ -17,11 +17,8 @@ import GroupAvatar from './GroupAvatar';
  */
 
 type Props = {
-  firstName: string,
-  lastName: string,
-  avatar: string,
+  names: Array<string>,
   trustScore: string,
-  connectionDate: string,
 };
 
 class EligibleGroupCard extends React.Component<Props> {

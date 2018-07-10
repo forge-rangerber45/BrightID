@@ -1,7 +1,7 @@
 // @flow
 
 import * as React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Alert, StyleSheet, Text, View } from 'react-native';
 import { connect } from 'react-redux';
 import { Camera, BarCodeScanner, Permissions } from 'expo';
 import Ionicons from 'react-native-vector-icons/Ionicons';
@@ -28,6 +28,8 @@ class BarcodeScannerScreen extends React.Component<Props, State> {
     hasCameraPermission: false,
     scanBarcode: false,
     type: Camera.Constants.Type.back,
+    qrData: '',
+    dataFound: false,
   };
 
   async componentWillMount() {
@@ -35,7 +37,10 @@ class BarcodeScannerScreen extends React.Component<Props, State> {
     this.setState({ hasCameraPermission: status === 'granted' });
   }
   handleBarCodeRead = ({ type, data }) => {
-    this.props.navigation.navigate;
+    this.setState({ qrData: data, dataFound: true });
+    if (!this.state.dataFound) {
+      Alert.alert(data);
+    }
   };
   render() {
     const { hasCameraPermission } = this.state;

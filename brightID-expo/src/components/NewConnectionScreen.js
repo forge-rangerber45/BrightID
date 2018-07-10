@@ -1,22 +1,16 @@
 // @flow
 
 import * as React from 'react';
-import { Text, FlatList, StyleSheet, View } from 'react-native';
+import { Modal, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { connect } from 'react-redux';
-import SearchConnections from './SearchConnections';
-import ConnectionCard from './ConnectionCard';
+import Connect from './Connect';
 
 /**
  * Connection screen of BrightID
  */
 
 type Props = {
-  allConnections: Array<{
-    firstName: string,
-    lastName: string,
-    id: number,
-  }>,
-  searchParam: string,
+  navigation: { navigate: Function },
 };
 
 class NewConnectionScreen extends React.Component<Props> {
@@ -27,7 +21,24 @@ class NewConnectionScreen extends React.Component<Props> {
   render() {
     return (
       <View style={styles.container}>
-        <Text>Hi</Text>
+        <Text style={styles.makeConnectionTitle}>How to make a connection</Text>
+        <Text style={styles.infoText}>
+          There are a unique set of public and private keys stored on this
+          device that must be transferred in order to make a new connection.
+          Please select one of the options below:
+        </Text>
+        <TouchableOpacity style={styles.displayQR}>
+          <Text style={styles.buttonText}>Display QR Code</Text>
+        </TouchableOpacity>
+        <TouchableOpacity
+          style={styles.scanQR}
+          onPress={() => {
+            this.props.navigation.navigate('BarcodeScanner');
+          }}
+        >
+          <Text style={styles.buttonText}>Scan QR Code</Text>
+        </TouchableOpacity>
+        <Connect navigation={this.props.navigation} />
       </View>
     );
   }
@@ -41,9 +52,43 @@ const styles = StyleSheet.create({
     flexDirection: 'column',
     justifyContent: 'flex-start',
   },
-  connectionsContainer: {
-    marginTop: 8,
-    flex: 1,
+  infoText: {
+    fontFamily: 'ApexNew-Book',
+    fontSize: 16,
+    marginTop: 16,
+    width: '90%',
+  },
+  makeConnectionTitle: {
+    fontFamily: 'ApexNew-Book',
+    fontSize: 23,
+    shadowColor: 'rgba(0,0,0,0.32)',
+    shadowOffset: { width: 0, height: 2 },
+    shadowRadius: 4,
+    marginTop: 22,
+  },
+  displayQR: {
+    borderWidth: 1,
+    borderColor: '#4990e2',
+    paddingTop: 13,
+    paddingBottom: 12,
+    width: '83.33%',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 22,
+  },
+  scanQR: {
+    borderWidth: 1,
+    borderColor: '#4990e2',
+    paddingTop: 13,
+    paddingBottom: 12,
+    width: '83.33%',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginTop: 22,
+  },
+  buttonText: {
+    fontFamily: 'ApexNew-Medium',
+    color: '#4990e2',
   },
 });
 

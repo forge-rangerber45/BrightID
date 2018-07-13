@@ -43,12 +43,29 @@
 		34FBD289EF6945D0B170AC79 /* ApexNew-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 4A947147774440A8902207D7 /* ApexNew-Medium.otf */; };
 		37989E0CADF04D2EB345394F /* Entypo.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F174E5B0DC754BC59B69EB2B /* Entypo.ttf */; };
 		39994A19DFED43D89183285B /* Eurostile-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9ED84DCE3B584F438AC6E78B /* Eurostile-Regular.ttf */; };
+		4655956DF2334B658F832CC3 /* libRNRandomBytes.a in Frameworks */ = {isa = PBXBuildFile; fileRef = DECCF2C0B8B64489808A1012 /* libRNRandomBytes.a */; };
+		549D2ABB8FD0400D95CF431F /* libRNOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 845053D560EC4D429A2EBEC1 /* libRNOS.a */; };
 		5E9157361DD0AC6A00FF2AA8 /* libRCTAnimation.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E9157331DD0AC6500FF2AA8 /* libRCTAnimation.a */; };
 		5FA3804771B94F63BD2A0F99 /* Apex New Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 2858B066ED624B3D9D153D38 /* Apex New Medium.otf */; };
 		6A02355258A6429F8EEB3F9D /* Octicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 68FDE6C07BE74FD8BE3A3A4B /* Octicons.ttf */; };
 		76F9C673E705472E86FDA08E /* EurostileRegular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6EE4E71BD0F24545A916572E /* EurostileRegular.ttf */; };
+		7A729B44783F4897A3D1999B /* libUdpSockets.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 783C3080E34C4F9490A5B68E /* libUdpSockets.a */; };
 		832341BD1AAA6AB300B99B32 /* libRCTText.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 832341B51AAA6A8300B99B32 /* libRCTText.a */; };
 		8C976462C8624F279D55F2FC /* Ionicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 172C74E4038948E1881F028D /* Ionicons.ttf */; };
+		8E9BBA2ECB5B4138BD86810C /* libTcpSockets.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C73E51A7D1AD481D9A42B604 /* libTcpSockets.a */; };
+		927D97C220F6BB4A0076BBC9 /* WebRTC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97C120F6BB490076BBC9 /* WebRTC.framework */; };
+		927D97C320F6BC2F0076BBC9 /* WebRTC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97C120F6BB490076BBC9 /* WebRTC.framework */; };
+		927D97C420F6BC2F0076BBC9 /* WebRTC.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97C120F6BB490076BBC9 /* WebRTC.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		927D97C720F6BCC10076BBC9 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97C620F6BCC10076BBC9 /* AVFoundation.framework */; };
+		927D97C920F6BCCF0076BBC9 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97C820F6BCCF0076BBC9 /* AudioToolbox.framework */; };
+		927D97CB20F6BCD90076BBC9 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97CA20F6BCD90076BBC9 /* CoreGraphics.framework */; };
+		927D97CD20F6BCE20076BBC9 /* GLKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97CC20F6BCE20076BBC9 /* GLKit.framework */; };
+		927D97CF20F6BCEE0076BBC9 /* CoreAudio.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97CE20F6BCEE0076BBC9 /* CoreAudio.framework */; };
+		927D97D120F6BCF70076BBC9 /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97D020F6BCF70076BBC9 /* CoreVideo.framework */; };
+		927D97D320F6BD080076BBC9 /* VideoToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97D220F6BD080076BBC9 /* VideoToolbox.framework */; };
+		927D97D520F6BD200076BBC9 /* libc.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97D420F6BD1F0076BBC9 /* libc.tbd */; };
+		927D97D820F6BD2F0076BBC9 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97D620F6BD2F0076BBC9 /* libsqlite3.tbd */; };
+		927D97D920F6BD2F0076BBC9 /* libstdc++.6.0.9.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 927D97D720F6BD2F0076BBC9 /* libstdc++.6.0.9.tbd */; };
 		9746F3EEB5104ACDA550B75C /* ApexNew-Book.otf in Resources */ = {isa = PBXBuildFile; fileRef = CE8CA06ABFCF48F6BC4A9A92 /* ApexNew-Book.otf */; };
 		9AB98F779BF64CD9A43D4626 /* libRNImagePicker.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4ABAAB2A301C45948C5FD12A /* libRNImagePicker.a */; };
 		9DFB53E42D224EBC91FE597C /* ufonts.com_apexnew-thin-opentype.otf in Resources */ = {isa = PBXBuildFile; fileRef = E023AC78DEA24998A23E2C10 /* ufonts.com_apexnew-thin-opentype.otf */; };
@@ -59,15 +76,11 @@
 		D48FBEBF5E174C7488D181F7 /* Eurostile.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 474A98462CF8402A9FBEA810 /* Eurostile.ttf */; };
 		D6387D22BEF1415F98CD7FF4 /* MaterialIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C871160A68354C269629C10F /* MaterialIcons.ttf */; };
 		E3265E3BF2414DA786B6431F /* EvilIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7DC94DC0FF4E495E8D19702E /* EvilIcons.ttf */; };
+		E53E363E60754451AFB5CD4A /* libRNRandomBytes-tvOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CE30E7007FF84F16BD6ECC88 /* libRNRandomBytes-tvOS.a */; };
 		E66940AED9BA4F8D81BD1B0D /* MaterialCommunityIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 842D198371B84E9AB3E6490E /* MaterialCommunityIcons.ttf */; };
 		E8B13C77114941A8A0CCF497 /* libBVLinearGradient.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A7BCFB6817C4C7CA07D5702 /* libBVLinearGradient.a */; };
 		F2EA3319C31E4643AA0A2558 /* SimpleLineIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8780CB370AD24F2FBBDE21EF /* SimpleLineIcons.ttf */; };
-		4655956DF2334B658F832CC3 /* libRNRandomBytes.a in Frameworks */ = {isa = PBXBuildFile; fileRef = DECCF2C0B8B64489808A1012 /* libRNRandomBytes.a */; };
-		E53E363E60754451AFB5CD4A /* libRNRandomBytes-tvOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CE30E7007FF84F16BD6ECC88 /* libRNRandomBytes-tvOS.a */; };
-		E44D1870BB6D445D9278D1D8 /* libRCTWebRTC.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A41A0210C1347DAA9724CEC /* libRCTWebRTC.a */; };
-		549D2ABB8FD0400D95CF431F /* libRNOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 845053D560EC4D429A2EBEC1 /* libRNOS.a */; };
-		7A729B44783F4897A3D1999B /* libUdpSockets.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 783C3080E34C4F9490A5B68E /* libUdpSockets.a */; };
-		8E9BBA2ECB5B4138BD86810C /* libTcpSockets.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C73E51A7D1AD481D9A42B604 /* libTcpSockets.a */; };
+		7132C9A28BB94F45A9ABBA7C /* libRNCamera.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 1554BB2C473D48928CBA8E58 /* libRNCamera.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -337,6 +350,27 @@
 			remoteGlobalIDString = 58B5119B1A9E6C1200147676;
 			remoteInfo = RCTText;
 		};
+		9267854220F6B932001A5849 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D286B1E984E74BE18F809B7C /* RNRandomBytes.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 73EEC9391BFE4B1D00D468EB;
+			remoteInfo = RNRandomBytes;
+		};
+		9267854420F6B932001A5849 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D286B1E984E74BE18F809B7C /* RNRandomBytes.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 163CDE4E2087CAD3001065FB;
+			remoteInfo = "RNRandomBytes-tvOS";
+		};
+		927D97BF20F6B9840076BBC9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D0BE37381BBD405F9F2538F9 /* RNOS.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 134814201AA4EA6300B7C361;
+			remoteInfo = RNOS;
+		};
 		92BAD56E20BF230300AE76BA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = E1074A4C74DA4A2EBB55B141 /* BVLinearGradient.xcodeproj */;
@@ -350,6 +384,20 @@
 			proxyType = 2;
 			remoteGlobalIDString = 64AA15081EF7F30100718508;
 			remoteInfo = "BVLinearGradient-tvOS";
+		};
+		92D9614220F6B91C006D7104 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EBE03A56B13C402EB7E7B368 /* TcpSockets.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 134814201AA4EA6300B7C361;
+			remoteInfo = TcpSockets;
+		};
+		92D9614520F6B91C006D7104 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 13E5C9FB1D9D419EBFF4E078 /* UdpSockets.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 134814201AA4EA6300B7C361;
+			remoteInfo = UdpSockets;
 		};
 		92E9046E20B5A88900107E54 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -374,6 +422,20 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		927D97C520F6BC2F0076BBC9 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				927D97C420F6BC2F0076BBC9 /* WebRTC.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		008F07F21AC5B25A0029DE68 /* main.jsbundle */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = main.jsbundle; sourceTree = "<group>"; };
 		00C302A71ABCB8CE00DB3ED1 /* RCTActionSheet.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = RCTActionSheet.xcodeproj; path = "../node_modules/react-native/Libraries/ActionSheetIOS/RCTActionSheet.xcodeproj"; sourceTree = "<group>"; };
@@ -394,6 +456,7 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = BrightID/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = BrightID/Info.plist; sourceTree = "<group>"; };
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = BrightID/main.m; sourceTree = "<group>"; };
+		13E5C9FB1D9D419EBFF4E078 /* UdpSockets.xcodeproj */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = "wrapper.pb-project"; name = UdpSockets.xcodeproj; path = "../node_modules/react-native-udp/ios/UdpSockets.xcodeproj"; sourceTree = "<group>"; };
 		146833FF1AC3E56700842450 /* React.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = React.xcodeproj; path = "../node_modules/react-native/React/React.xcodeproj"; sourceTree = "<group>"; };
 		172C74E4038948E1881F028D /* Ionicons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Ionicons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Ionicons.ttf"; sourceTree = "<group>"; };
 		2858B066ED624B3D9D153D38 /* Apex New Medium.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Apex New Medium.otf"; path = "../assets/fonts/Apex New Medium.otf"; sourceTree = "<group>"; };
@@ -412,34 +475,44 @@
 		6A7BCFB6817C4C7CA07D5702 /* libBVLinearGradient.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libBVLinearGradient.a; sourceTree = "<group>"; };
 		6EE4E71BD0F24545A916572E /* EurostileRegular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = EurostileRegular.ttf; path = ../assets/fonts/EurostileRegular.ttf; sourceTree = "<group>"; };
 		76A75DDEB86644F5B2AD47E4 /* ufonts.com_apexnew-medium-opentype.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "ufonts.com_apexnew-medium-opentype.otf"; path = "../assets/fonts/ufonts.com_apexnew-medium-opentype.otf"; sourceTree = "<group>"; };
+		783C3080E34C4F9490A5B68E /* libUdpSockets.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libUdpSockets.a; sourceTree = "<group>"; };
 		78C398B01ACF4ADC00677621 /* RCTLinking.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = RCTLinking.xcodeproj; path = "../node_modules/react-native/Libraries/LinkingIOS/RCTLinking.xcodeproj"; sourceTree = "<group>"; };
 		7DC94DC0FF4E495E8D19702E /* EvilIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = EvilIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/EvilIcons.ttf"; sourceTree = "<group>"; };
 		832341B01AAA6A8300B99B32 /* RCTText.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = RCTText.xcodeproj; path = "../node_modules/react-native/Libraries/Text/RCTText.xcodeproj"; sourceTree = "<group>"; };
 		842D198371B84E9AB3E6490E /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = MaterialCommunityIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; };
+		845053D560EC4D429A2EBEC1 /* libRNOS.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNOS.a; sourceTree = "<group>"; };
 		8780CB370AD24F2FBBDE21EF /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = SimpleLineIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/SimpleLineIcons.ttf"; sourceTree = "<group>"; };
+		927D97C120F6BB490076BBC9 /* WebRTC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebRTC.framework; path = "../node_modules/react-native-webrtc/ios/WebRTC.framework"; sourceTree = "<group>"; };
+		927D97C620F6BCC10076BBC9 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		927D97C820F6BCCF0076BBC9 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		927D97CA20F6BCD90076BBC9 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		927D97CC20F6BCE20076BBC9 /* GLKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GLKit.framework; path = System/Library/Frameworks/GLKit.framework; sourceTree = SDKROOT; };
+		927D97CE20F6BCEE0076BBC9 /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		927D97D020F6BCF70076BBC9 /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		927D97D220F6BD080076BBC9 /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
+		927D97D420F6BD1F0076BBC9 /* libc.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libc.tbd; path = usr/lib/libc.tbd; sourceTree = SDKROOT; };
+		927D97D620F6BD2F0076BBC9 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		927D97D720F6BD2F0076BBC9 /* libstdc++.6.0.9.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libstdc++.6.0.9.tbd"; path = "usr/lib/libstdc++.6.0.9.tbd"; sourceTree = SDKROOT; };
 		96F0586385E7442C9557E4D1 /* apexnewbookwebfont.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = apexnewbookwebfont.ttf; path = ../assets/fonts/apexnewbookwebfont.ttf; sourceTree = "<group>"; };
 		9ED84DCE3B584F438AC6E78B /* Eurostile-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Eurostile-Regular.ttf"; path = "../assets/fonts/Eurostile-Regular.ttf"; sourceTree = "<group>"; };
 		ADBDB91F1DFEBF0600ED6528 /* RCTBlob.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = RCTBlob.xcodeproj; path = "../node_modules/react-native/Libraries/Blob/RCTBlob.xcodeproj"; sourceTree = "<group>"; };
 		AEF126A6436747A3A1003686 /* Zocial.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Zocial.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Zocial.ttf"; sourceTree = "<group>"; };
 		C0ED7167F9A0461FA93F490B /* RNVectorIcons.xcodeproj */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = "wrapper.pb-project"; name = RNVectorIcons.xcodeproj; path = "../node_modules/react-native-vector-icons/RNVectorIcons.xcodeproj"; sourceTree = "<group>"; };
+		C73E51A7D1AD481D9A42B604 /* libTcpSockets.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libTcpSockets.a; sourceTree = "<group>"; };
 		C871160A68354C269629C10F /* MaterialIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = MaterialIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf"; sourceTree = "<group>"; };
+		CE30E7007FF84F16BD6ECC88 /* libRNRandomBytes-tvOS.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = "libRNRandomBytes-tvOS.a"; sourceTree = "<group>"; };
 		CE8CA06ABFCF48F6BC4A9A92 /* ApexNew-Book.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "ApexNew-Book.otf"; path = "../assets/fonts/ApexNew-Book.otf"; sourceTree = "<group>"; };
 		D00DE2F7C2014E99AF64DC6E /* FontAwesome.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = FontAwesome.ttf; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome.ttf"; sourceTree = "<group>"; };
+		D0BE37381BBD405F9F2538F9 /* RNOS.xcodeproj */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = "wrapper.pb-project"; name = RNOS.xcodeproj; path = "../node_modules/react-native-os/ios/RNOS.xcodeproj"; sourceTree = "<group>"; };
+		D286B1E984E74BE18F809B7C /* RNRandomBytes.xcodeproj */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = "wrapper.pb-project"; name = RNRandomBytes.xcodeproj; path = "../node_modules/react-native-randombytes/RNRandomBytes.xcodeproj"; sourceTree = "<group>"; };
+		DECCF2C0B8B64489808A1012 /* libRNRandomBytes.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNRandomBytes.a; sourceTree = "<group>"; };
 		E023AC78DEA24998A23E2C10 /* ufonts.com_apexnew-thin-opentype.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "ufonts.com_apexnew-thin-opentype.otf"; path = "../assets/fonts/ufonts.com_apexnew-thin-opentype.otf"; sourceTree = "<group>"; };
 		E1074A4C74DA4A2EBB55B141 /* BVLinearGradient.xcodeproj */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = "wrapper.pb-project"; name = BVLinearGradient.xcodeproj; path = "../node_modules/react-native-linear-gradient/BVLinearGradient.xcodeproj"; sourceTree = "<group>"; };
+		EBE03A56B13C402EB7E7B368 /* TcpSockets.xcodeproj */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = "wrapper.pb-project"; name = TcpSockets.xcodeproj; path = "../node_modules/react-native-tcp/ios/TcpSockets.xcodeproj"; sourceTree = "<group>"; };
 		F174E5B0DC754BC59B69EB2B /* Entypo.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = Entypo.ttf; path = "../node_modules/react-native-vector-icons/Fonts/Entypo.ttf"; sourceTree = "<group>"; };
 		F573A41556CE4AD6AC2CFD68 /* ufonts.com_apexnew-book-opentype.otf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "ufonts.com_apexnew-book-opentype.otf"; path = "../assets/fonts/ufonts.com_apexnew-book-opentype.otf"; sourceTree = "<group>"; };
-		D286B1E984E74BE18F809B7C /* RNRandomBytes.xcodeproj */ = {isa = PBXFileReference; name = "RNRandomBytes.xcodeproj"; path = "../node_modules/react-native-randombytes/RNRandomBytes.xcodeproj"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = wrapper.pb-project; explicitFileType = undefined; includeInIndex = 0; };
-		DECCF2C0B8B64489808A1012 /* libRNRandomBytes.a */ = {isa = PBXFileReference; name = "libRNRandomBytes.a"; path = "libRNRandomBytes.a"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = archive.ar; explicitFileType = undefined; includeInIndex = 0; };
-		CE30E7007FF84F16BD6ECC88 /* libRNRandomBytes-tvOS.a */ = {isa = PBXFileReference; name = "libRNRandomBytes-tvOS.a"; path = "libRNRandomBytes-tvOS.a"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = archive.ar; explicitFileType = undefined; includeInIndex = 0; };
-		F237E62E73C347DD9DB85094 /* RCTWebRTC.xcodeproj */ = {isa = PBXFileReference; name = "RCTWebRTC.xcodeproj"; path = "../node_modules/react-native-webrtc/ios/RCTWebRTC.xcodeproj"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = wrapper.pb-project; explicitFileType = undefined; includeInIndex = 0; };
-		4A41A0210C1347DAA9724CEC /* libRCTWebRTC.a */ = {isa = PBXFileReference; name = "libRCTWebRTC.a"; path = "libRCTWebRTC.a"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = archive.ar; explicitFileType = undefined; includeInIndex = 0; };
-		D0BE37381BBD405F9F2538F9 /* RNOS.xcodeproj */ = {isa = PBXFileReference; name = "RNOS.xcodeproj"; path = "../node_modules/react-native-os/ios/RNOS.xcodeproj"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = wrapper.pb-project; explicitFileType = undefined; includeInIndex = 0; };
-		845053D560EC4D429A2EBEC1 /* libRNOS.a */ = {isa = PBXFileReference; name = "libRNOS.a"; path = "libRNOS.a"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = archive.ar; explicitFileType = undefined; includeInIndex = 0; };
-		13E5C9FB1D9D419EBFF4E078 /* UdpSockets.xcodeproj */ = {isa = PBXFileReference; name = "UdpSockets.xcodeproj"; path = "../node_modules/react-native-udp/ios/UdpSockets.xcodeproj"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = wrapper.pb-project; explicitFileType = undefined; includeInIndex = 0; };
-		783C3080E34C4F9490A5B68E /* libUdpSockets.a */ = {isa = PBXFileReference; name = "libUdpSockets.a"; path = "libUdpSockets.a"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = archive.ar; explicitFileType = undefined; includeInIndex = 0; };
-		EBE03A56B13C402EB7E7B368 /* TcpSockets.xcodeproj */ = {isa = PBXFileReference; name = "TcpSockets.xcodeproj"; path = "../node_modules/react-native-tcp/ios/TcpSockets.xcodeproj"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = wrapper.pb-project; explicitFileType = undefined; includeInIndex = 0; };
-		C73E51A7D1AD481D9A42B604 /* libTcpSockets.a */ = {isa = PBXFileReference; name = "libTcpSockets.a"; path = "libTcpSockets.a"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = archive.ar; explicitFileType = undefined; includeInIndex = 0; };
+		F771D998A3B143D99AAAB186 /* RNCamera.xcodeproj */ = {isa = PBXFileReference; name = "RNCamera.xcodeproj"; path = "../node_modules/react-native-camera/ios/RNCamera.xcodeproj"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = wrapper.pb-project; explicitFileType = undefined; includeInIndex = 0; };
+		1554BB2C473D48928CBA8E58 /* libRNCamera.a */ = {isa = PBXFileReference; name = "libRNCamera.a"; path = "libRNCamera.a"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = archive.ar; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -455,6 +528,16 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				927D97D820F6BD2F0076BBC9 /* libsqlite3.tbd in Frameworks */,
+				927D97D920F6BD2F0076BBC9 /* libstdc++.6.0.9.tbd in Frameworks */,
+				927D97D520F6BD200076BBC9 /* libc.tbd in Frameworks */,
+				927D97D320F6BD080076BBC9 /* VideoToolbox.framework in Frameworks */,
+				927D97D120F6BCF70076BBC9 /* CoreVideo.framework in Frameworks */,
+				927D97CF20F6BCEE0076BBC9 /* CoreAudio.framework in Frameworks */,
+				927D97CD20F6BCE20076BBC9 /* GLKit.framework in Frameworks */,
+				927D97CB20F6BCD90076BBC9 /* CoreGraphics.framework in Frameworks */,
+				927D97C920F6BCCF0076BBC9 /* AudioToolbox.framework in Frameworks */,
+				927D97C720F6BCC10076BBC9 /* AVFoundation.framework in Frameworks */,
 				ADBDB9381DFEBF1600ED6528 /* libRCTBlob.a in Frameworks */,
 				5E9157361DD0AC6A00FF2AA8 /* libRCTAnimation.a in Frameworks */,
 				146834051AC3E58100842450 /* libReact.a in Frameworks */,
@@ -462,20 +545,22 @@
 				00C302E51ABCBA2D00DB3ED1 /* libRCTActionSheet.a in Frameworks */,
 				00C302E71ABCBA2D00DB3ED1 /* libRCTGeolocation.a in Frameworks */,
 				00C302E81ABCBA2D00DB3ED1 /* libRCTImage.a in Frameworks */,
+				927D97C220F6BB4A0076BBC9 /* WebRTC.framework in Frameworks */,
 				133E29F31AD74F7200F7D852 /* libRCTLinking.a in Frameworks */,
 				00C302E91ABCBA2D00DB3ED1 /* libRCTNetwork.a in Frameworks */,
 				139105C61AF99C1200B5F7CC /* libRCTSettings.a in Frameworks */,
 				832341BD1AAA6AB300B99B32 /* libRCTText.a in Frameworks */,
 				00C302EA1ABCBA2D00DB3ED1 /* libRCTVibration.a in Frameworks */,
 				139FDEF61B0652A700C62182 /* libRCTWebSocket.a in Frameworks */,
+				927D97C320F6BC2F0076BBC9 /* WebRTC.framework in Frameworks */,
 				9AB98F779BF64CD9A43D4626 /* libRNImagePicker.a in Frameworks */,
 				31CBD85750BA46EF976D7A91 /* libRNVectorIcons.a in Frameworks */,
 				E8B13C77114941A8A0CCF497 /* libBVLinearGradient.a in Frameworks */,
 				4655956DF2334B658F832CC3 /* libRNRandomBytes.a in Frameworks */,
-				E44D1870BB6D445D9278D1D8 /* libRCTWebRTC.a in Frameworks */,
 				549D2ABB8FD0400D95CF431F /* libRNOS.a in Frameworks */,
 				7A729B44783F4897A3D1999B /* libUdpSockets.a in Frameworks */,
 				8E9BBA2ECB5B4138BD86810C /* libTcpSockets.a in Frameworks */,
+				7132C9A28BB94F45A9ABBA7C /* libRNCamera.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -625,6 +710,16 @@
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				927D97D620F6BD2F0076BBC9 /* libsqlite3.tbd */,
+				927D97D720F6BD2F0076BBC9 /* libstdc++.6.0.9.tbd */,
+				927D97D420F6BD1F0076BBC9 /* libc.tbd */,
+				927D97D220F6BD080076BBC9 /* VideoToolbox.framework */,
+				927D97D020F6BCF70076BBC9 /* CoreVideo.framework */,
+				927D97CE20F6BCEE0076BBC9 /* CoreAudio.framework */,
+				927D97CC20F6BCE20076BBC9 /* GLKit.framework */,
+				927D97CA20F6BCD90076BBC9 /* CoreGraphics.framework */,
+				927D97C820F6BCCF0076BBC9 /* AudioToolbox.framework */,
+				927D97C620F6BCC10076BBC9 /* AVFoundation.framework */,
 				2D16E6891FA4F8E400B85C8A /* libReact.a */,
 			);
 			name = Frameworks;
@@ -696,10 +791,10 @@
 				C0ED7167F9A0461FA93F490B /* RNVectorIcons.xcodeproj */,
 				E1074A4C74DA4A2EBB55B141 /* BVLinearGradient.xcodeproj */,
 				D286B1E984E74BE18F809B7C /* RNRandomBytes.xcodeproj */,
-				F237E62E73C347DD9DB85094 /* RCTWebRTC.xcodeproj */,
 				D0BE37381BBD405F9F2538F9 /* RNOS.xcodeproj */,
 				13E5C9FB1D9D419EBFF4E078 /* UdpSockets.xcodeproj */,
 				EBE03A56B13C402EB7E7B368 /* TcpSockets.xcodeproj */,
+				F771D998A3B143D99AAAB186 /* RNCamera.xcodeproj */,
 			);
 			name = Libraries;
 			sourceTree = "<group>";
@@ -716,6 +811,7 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				927D97C120F6BB490076BBC9 /* WebRTC.framework */,
 				13B07FAE1A68108700A75B9A /* BrightID */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				00E356EF1AD99517003FC87E /* BrightIDTests */,
@@ -740,11 +836,44 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		9267851620F6B932001A5849 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9267854320F6B932001A5849 /* libRNRandomBytes.a */,
+				9267854520F6B932001A5849 /* libRNRandomBytes-tvOS.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		927D97BC20F6B9840076BBC9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				927D97C020F6B9840076BBC9 /* libRNOS.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
 		92BAD56A20BF230300AE76BA /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				92BAD56F20BF230300AE76BA /* libBVLinearGradient.a */,
 				92BAD57120BF230300AE76BA /* libBVLinearGradient.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		92D9611420F6B91B006D7104 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				92D9614320F6B91C006D7104 /* libTcpSockets.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		92D9611620F6B91B006D7104 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				92D9614620F6B91C006D7104 /* libUdpSockets.a */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -755,6 +884,12 @@
 				4ABAAB2A301C45948C5FD12A /* libRNImagePicker.a */,
 				289F890B9FEA4FDD8FAF20C3 /* libRNVectorIcons.a */,
 				6A7BCFB6817C4C7CA07D5702 /* libBVLinearGradient.a */,
+				DECCF2C0B8B64489808A1012 /* libRNRandomBytes.a */,
+				4A41A0210C1347DAA9724CEC /* libRCTWebRTC.a */,
+				845053D560EC4D429A2EBEC1 /* libRNOS.a */,
+				783C3080E34C4F9490A5B68E /* libUdpSockets.a */,
+				C73E51A7D1AD481D9A42B604 /* libTcpSockets.a */,
+				CE30E7007FF84F16BD6ECC88 /* libRNRandomBytes-tvOS.a */,
 			);
 			name = "Recovered References";
 			sourceTree = "<group>";
@@ -813,6 +948,7 @@
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				927D97C520F6BC2F0076BBC9 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -956,8 +1092,24 @@
 					ProjectRef = 0AFCAA29CD6C46F3A38D6EC4 /* RNImagePicker.xcodeproj */;
 				},
 				{
+					ProductGroup = 927D97BC20F6B9840076BBC9 /* Products */;
+					ProjectRef = D0BE37381BBD405F9F2538F9 /* RNOS.xcodeproj */;
+				},
+				{
+					ProductGroup = 9267851620F6B932001A5849 /* Products */;
+					ProjectRef = D286B1E984E74BE18F809B7C /* RNRandomBytes.xcodeproj */;
+				},
+				{
 					ProductGroup = 92E9046B20B5A88900107E54 /* Products */;
 					ProjectRef = C0ED7167F9A0461FA93F490B /* RNVectorIcons.xcodeproj */;
+				},
+				{
+					ProductGroup = 92D9611420F6B91B006D7104 /* Products */;
+					ProjectRef = EBE03A56B13C402EB7E7B368 /* TcpSockets.xcodeproj */;
+				},
+				{
+					ProductGroup = 92D9611620F6B91B006D7104 /* Products */;
+					ProjectRef = 13E5C9FB1D9D419EBFF4E078 /* UdpSockets.xcodeproj */;
 				},
 			);
 			projectRoot = "";
@@ -1223,6 +1375,27 @@
 			remoteRef = 832341B41AAA6A8300B99B32 /* PBXContainerItemProxy */;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
+		9267854320F6B932001A5849 /* libRNRandomBytes.a */ = {
+			isa = PBXReferenceProxy;
+			fileType = archive.ar;
+			path = libRNRandomBytes.a;
+			remoteRef = 9267854220F6B932001A5849 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		9267854520F6B932001A5849 /* libRNRandomBytes-tvOS.a */ = {
+			isa = PBXReferenceProxy;
+			fileType = archive.ar;
+			path = "libRNRandomBytes-tvOS.a";
+			remoteRef = 9267854420F6B932001A5849 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		927D97C020F6B9840076BBC9 /* libRNOS.a */ = {
+			isa = PBXReferenceProxy;
+			fileType = archive.ar;
+			path = libRNOS.a;
+			remoteRef = 927D97BF20F6B9840076BBC9 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
 		92BAD56F20BF230300AE76BA /* libBVLinearGradient.a */ = {
 			isa = PBXReferenceProxy;
 			fileType = archive.ar;
@@ -1235,6 +1408,20 @@
 			fileType = archive.ar;
 			path = libBVLinearGradient.a;
 			remoteRef = 92BAD57020BF230300AE76BA /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		92D9614320F6B91C006D7104 /* libTcpSockets.a */ = {
+			isa = PBXReferenceProxy;
+			fileType = archive.ar;
+			path = libTcpSockets.a;
+			remoteRef = 92D9614220F6B91C006D7104 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		92D9614620F6B91C006D7104 /* libUdpSockets.a */ = {
+			isa = PBXReferenceProxy;
+			fileType = archive.ar;
+			path = libUdpSockets.a;
+			remoteRef = 92D9614520F6B91C006D7104 /* PBXContainerItemProxy */;
 			sourceTree = BUILT_PRODUCTS_DIR;
 		};
 		92E9046F20B5A88900107E54 /* libRNImagePicker.a */ = {
@@ -1423,25 +1610,18 @@
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = BrightIDTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 				);
 				OTHER_LDFLAGS = (
@@ -1463,25 +1643,18 @@
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = BrightIDTests/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 				);
 				OTHER_LDFLAGS = (
@@ -1502,19 +1675,24 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEAD_CODE_STRIPPING = NO;
 				DEVELOPMENT_TEAM = 8YXQK74X6B;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = "$(SRCROOT)/../node_modules/react-native-webrtc/ios/**";
 				HEADER_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = BrightID/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/../node_modules/react-native-webrtc/ios/**";
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
@@ -1533,20 +1711,26 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = NO;
 				DEVELOPMENT_TEAM = 8YXQK74X6B;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = "$(SRCROOT)/../node_modules/react-native-webrtc/ios/**";
 				HEADER_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = BrightID/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/../node_modules/react-native-webrtc/ios/**";
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-ObjC",
@@ -1575,24 +1759,17 @@
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = "BrightID-tvOS/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 				);
 				OTHER_LDFLAGS = (
@@ -1624,24 +1801,17 @@
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = "BrightID-tvOS/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 				);
 				OTHER_LDFLAGS = (
@@ -1672,24 +1842,17 @@
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = "BrightID-tvOSTests/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 				);
 				OTHER_LDFLAGS = (
@@ -1720,24 +1883,17 @@
 					"$(SRCROOT)/../node_modules/react-native-image-picker/ios",
 					"$(SRCROOT)/../node_modules/react-native-vector-icons/RNVectorIconsManager",
 					"$(SRCROOT)/../node_modules/react-native-linear-gradient/BVLinearGradient",
-					"$(SRCROOT)\..\node_modules\react-native-randombytes",
-					"$(SRCROOT)\..\node_modules\react-native-webrtc\ios\RCTWebRTC/**",
-					"$(SRCROOT)\..\node_modules\react-native-os\ios",
-					"$(SRCROOT)\..\node_modules\react-native-udp\ios/**",
-					"$(SRCROOT)\..\node_modules\react-native-tcp\ios/**",
+					"$(SRCROOT)..\node_modules\neact-native-randombytes",
+					"$(SRCROOT)..\node_modules\neact-native-webrtciosRCTWebRTC/**",
+					"$(SRCROOT)..\node_modules\neact-native-osios",
+					"$(SRCROOT)..\node_modules\neact-native-udpios/**",
+					"$(SRCROOT)..\node_modules\neact-native-tcpios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
 				);
 				INFOPLIST_FILE = "BrightID-tvOSTests/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
-					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 					"\"$(SRCROOT)/$(TARGET_NAME)\"",
 				);
 				OTHER_LDFLAGS = (

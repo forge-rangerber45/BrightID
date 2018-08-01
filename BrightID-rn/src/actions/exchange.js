@@ -7,12 +7,12 @@ import { setPublicKey2 } from './index';
 
 export const GENERATE_MESSAGE = 'GENERATE_MESSAGE';
 
-export const generateMessage = (publicKey2: Object) => (
+export const generateMessage = (pk2: Object) => (
   dispatch: Function,
   getState: Function,
 ) => {
   // set publickey from nearby connection
-  publicKey2 = new Uint8Array(Object.values(publicKey2));
+  const publicKey2 = new Uint8Array(Object.values(pk2));
 
   dispatch(setPublicKey2(publicKey2));
   // generate timestamp
@@ -23,6 +23,8 @@ export const generateMessage = (publicKey2: Object) => (
   const message = strToUint8Array(
     publicKey.toString() + publicKey2.toString() + timestamp,
   );
+
+  // testing signed message
   const genKeys = nacl.sign.keyPair();
   // console.warn(publicKey.toString());
   console.warn(Buffer.from(message).toString());

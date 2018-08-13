@@ -24,7 +24,13 @@ import {
 
 import { resetWebrtc } from '../../actions';
 /**
- * Connection screen of BrightID
+ * My Code screen of BrightID
+ * ==================================================================
+ * displays a qrcode with rtcId url obtained from a signalling server
+ * this component also establishes a RTCPeerConnection and data channel
+ * when mounted - the RTC channel is initiated with rtcId credentials
+ * when unmounted - the RTC connection is removed
+ *
  */
 
 type Props = {
@@ -38,11 +44,6 @@ type State = {
 };
 
 class MyCodeScreen extends React.Component<Props, State> {
-  static navigationOptions = {
-    title: 'QR Code',
-    headerRight: <View />,
-  };
-
   constructor(props) {
     super(props);
     this.state = {
@@ -64,10 +65,8 @@ class MyCodeScreen extends React.Component<Props, State> {
     this.genQrCode();
     // initiate webrtc
     this.initiateWebrtc();
-    // poll signalling server
-    this.pollingId = setInterval(() => {
-      dispatch(fetchArbiter());
-    }, 1000);
+    // start polling server for remote desc and ice candidates
+    this.pollSignalServer();
   }
 
   async componentDidUpdate(prevProps) {
@@ -135,7 +134,7 @@ class MyCodeScreen extends React.Component<Props, State> {
   initiateWebrtc = async () => {
     const { dispatch } = this.props;
     // create webrtc instance
-    console.warn('creating w3ebrtc data channel');
+    console.log('creating w3ebrtc data channel');
     this.connection = new RTCPeerConnection(null);
     logging(this.connection, 'UserA');
     window.ca = this.connection;
@@ -146,31 +145,47 @@ class MyCodeScreen extends React.Component<Props, State> {
     // handle channel events
     this.updateChannel();
     // create offer and set local connection
-    console.warn('creating offer');
+    console.log('creating offer');
     const offer = await this.connection.createOffer();
     await this.connection.setLocalDescription(offer);
     // update redux store
     await dispatch(update({ type: OFFER, person: ALPHA, value: offer }));
   };
 
+  pollSignalServer = () => {
+    const { dispatch } = this.props;
+    // poll signalling server
+    this.pollingId = setInterval(() => {
+      dispatch(fetchArbiter());
+    }, 1000);
+  };
+
+  stopPollingServer = () => {
+    // clear polling interval
+    if (this.pollingId) {
+      clearInterval(this.pollingId);
+      this.pollingId = null;
+    }
+  };
+
   updateChannel = () => {
     const { dispatch } = this.props;
     if (this.channel) {
       this.channel.onopen = () => {
-        console.warn('user A channel opened');
+        console.log('user A channel opened');
         this.setState({
           connecting: false,
         });
       };
       this.channel.onclose = () => {
-        console.warn('user A channel closed');
+        console.log('user A channel closed');
       };
       /**
        * recieve webrtc messages here
        * pass data along to action creator in ../actions/webrtc
        */
       this.channel.onmessage = (e) => {
-        console.warn(`user A recieved message ${e.data}`);
+        console.log(`user A recieved message ${e.data}`);
         dispatch(handleRecievedMessage(e.data));
       };
     }
@@ -196,7 +211,7 @@ class MyCodeScreen extends React.Component<Props, State> {
         );
       }
     } catch (err) {
-      console.warn(err);
+      console.log(err);
     }
   };
 
@@ -237,7 +252,6 @@ const styles = StyleSheet.create({
     flex: 1,
     width: '100%',
     backgroundColor: '#fdfdfd',
-    // backgroundColor: 'blue',
     alignItems: 'center',
     justifyContent: 'center',
     flexDirection: 'column',

@@ -11,20 +11,17 @@ import {
 } from 'react-native-webrtc';
 import logging from '../../utils/logging';
 import { stringByteLength } from '../../utils/encoding';
-import channelLogging from './channelLogging';
+import channelLogging from '../../utils/channelLogging';
+import { ICE_SERVERS, handleRecievedMessage } from './webrtc';
 import {
   update,
   ANSWER,
-  ZETA,
-  ALPHA,
+  USERB,
+  USERA,
   ICE_CANDIDATE,
-  PUBLIC_KEY,
-  ICE_SERVERS,
   fetchArbiter,
-  handleRecievedMessage,
-  createKeypair,
   exchangeAvatar,
-} from './webrtc';
+} from './signalApi';
 
 import { socket } from './websockets';
 
@@ -37,7 +34,7 @@ import {
 /**
  * RTC Ansewr Screen of BrightID
  *
- * ZETA represents this user
+ * USERB represents this user
  * ==================================================================
  * exchanges user data
  * this component also establishes a RTCPeerConnection and data channel
@@ -53,6 +50,17 @@ type Props = {
   nameornym: string,
   dispatch: Function,
   rtcId: string,
+  arbiter: { USERA: {}, USERB: {} },
+  connectTimestamp: number,
+  connectPublicKey: Uint8Array,
+  connectNameornym: string,
+  connectTrustScore: string,
+  connectAvatar: string,
+  connectRecievedTimestamp: boolean,
+  connectRecievedTrustScore: boolean,
+  connectRecievedPublicKey: boolean,
+  connectRecievedNameornym: boolean,
+  connectRecievedAvatar: boolean,
   navigation: { goBack: Function, navigate: (string) => null },
 };
 
@@ -101,7 +109,6 @@ class RtcAnswerScreen extends React.Component<Props> {
         connectRecievedNameornym,
         connectRecievedAvatar,
         connectAvatar,
-        connect,
         navigation,
       } = this.props;
       /**
@@ -203,9 +210,9 @@ class RtcAnswerScreen extends React.Component<Props> {
         this.handleError();
       }
       // set remote description
-      if (this.connection && arbiter && arbiter.ALPHA && arbiter.ALPHA.OFFER) {
+      if (this.connection && arbiter && arbiter.USERA && arbiter.USERA.OFFER) {
         await this.connection.setRemoteDescription(
-          new RTCSessionDescription(arbiter.ALPHA.OFFER),
+          new RTCSessionDescription(arbiter.USERA.OFFER),
         );
       }
       // create answer
@@ -214,8 +221,9 @@ class RtcAnswerScreen extends React.Component<Props> {
       if (!answer) answer = await this.connection.createAnswer();
       // set local description
       await this.connection.setLocalDescription(answer);
-      // update redux store
-      await dispatch(update({ type: ANSWER, person: ZETA, value: answer }));
+
+      // update signaling server
+      await dispatch(update({ type: ANSWER, person: USERB, value: answer }));
 
       // setup all ice candidates?
     } catch (err) {
@@ -238,14 +246,14 @@ class RtcAnswerScreen extends React.Component<Props> {
     // update ice candidate
     this.socket.on('new-ice-candidate', ({ candidate, person }) => {
       console.log(`new ice candidate ${candidate}`);
-      if (person === ALPHA) this.setIceCandidate({ candidate, person });
+      if (person === USERA) this.setIceCandidate({ candidate, person });
       // console.log(`socketio update ${this.sucount}`);
     });
 
     // update connect avatar
     this.socket.on('avatar', ({ avatar, person }) => {
       console.log(`avatar: ${avatar}`);
-      if (person === ALPHA) {
+      if (person === USERA) {
         dispatch(setConnectAvatar(avatar));
       }
     });
@@ -273,14 +281,6 @@ class RtcAnswerScreen extends React.Component<Props> {
       this.channel.onmessage = (e) => {
         // handle recieved message
         dispatch(handleRecievedMessage(e.data, this.channel));
-      };
-      this.channel.onbufferedamountlow = (e) => {
-        console.log(`on buffered amount low`);
-        console.log(e);
-      };
-      this.channel.onerror = (e) => {
-        console.log(`channel error`);
-        console.log(e);
       };
     }
   };
@@ -339,7 +339,7 @@ class RtcAnswerScreen extends React.Component<Props> {
         console.log('here');
         // send avatar to signaling server
         // payload too big!!
-        // dispatch(exchangeAvatar({ person: ZETA }));
+        // dispatch(exchangeAvatar({ person: USERB }));
         // console.log('has user avatar');
         // let dataObj = { avatar: userAvatar };
         // console.log(`
@@ -378,14 +378,14 @@ class RtcAnswerScreen extends React.Component<Props> {
       if (e.candidate && !this.count) {
         /**
          * update the signaling server dispatcher with ice candidate info
-         * @param person = ZETA
+         * @param person = USERB
          * @param type = ICE_CANDIDATE
          * @param value = e.candidate
          */
 
         dispatch(
           update({
-            person: ZETA,
+            person: USERB,
             type: ICE_CANDIDATE,
             value: e.candidate,
           }),

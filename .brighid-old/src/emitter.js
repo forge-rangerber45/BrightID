@@ -1,7 +1,7 @@
-import Emittery from 'emittery';
+import mitt from 'mitt';
 
 // global event emitter
 
-const emitter = Emittery();
+const emitter = mitt();
 
 export default emitter;

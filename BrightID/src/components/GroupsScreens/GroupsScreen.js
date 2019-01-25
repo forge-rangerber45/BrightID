@@ -81,7 +81,12 @@ class GroupsScreen extends React.Component<Props, State> {
                 <Text style={styles.eligibleGroupTitle}>ELIGIBLE</Text>
                 {this.getTwoEligibleGroups()}
                 <View style={styles.eligibleBottomBorder} />
-                <TouchableOpacity style={styles.seeAllButton}>
+                <TouchableOpacity
+                  style={styles.seeAllButton}
+                  onPress={() => {
+                    navigation.navigate('EligibleGroups');
+                  }}
+                >
                   <Text style={styles.seeAllText}>
                     See all {this.props.eligibleGroups.length}
                   </Text>

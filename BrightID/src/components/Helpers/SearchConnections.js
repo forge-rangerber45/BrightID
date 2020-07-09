@@ -1,20 +1,18 @@
 // @flow
 
-import React, { useCallback, useEffect, useState, useRef } from 'react';
+import React, { useEffect, useRef } from 'react';
 import {
   Animated,
   TextInput,
   TouchableOpacity,
   StyleSheet,
-  View,
 } from 'react-native';
 import { SvgXml } from 'react-native-svg';
 import { useDispatch, useSelector } from 'react-redux';
 import Ionicon from 'react-native-vector-icons/Ionicons';
-import Octicons from 'react-native-vector-icons/Octicons';
 import { DEVICE_LARGE, DEVICE_IOS } from '@/utils/constants';
 import { navigate } from '@/NavigationService';
-import { setConnectionsSearchParam, setConnectionsSearchOpen } from '@/actions';
+import { setConnectionsSearch, setConnectionsSearchOpen } from '@/actions';
 import searchIcon from '@/static/search_icon.svg';
 
 /**
@@ -33,7 +31,7 @@ const SearchConnections = ({ sortable }) => {
     // reset search Param
     return () => {
       console.log('clearing search param');
-      dispatch(setConnectionsSearchParam(''));
+      dispatch(setConnectionsSearch(''));
       dispatch(setConnectionsSearchOpen(false));
     };
   }, []);
@@ -42,7 +40,7 @@ const SearchConnections = ({ sortable }) => {
 
   const getPidded = () => {
     if (searchOpen) {
-      dispatch(setConnectionsSearchParam(''));
+      dispatch(setConnectionsSearch(''));
       textInput.current.clear();
       textInput.current.blur();
     } else {
@@ -77,7 +75,7 @@ const SearchConnections = ({ sortable }) => {
       <TextInput
         ref={textInput}
         onChangeText={(value) => {
-          dispatch(setConnectionsSearchParam(value));
+          dispatch(setConnectionsSearch(value));
         }}
         style={[
           styles.searchField,
@@ -91,7 +89,7 @@ const SearchConnections = ({ sortable }) => {
         placeholderTextColor="#aaa"
         clearTextOnFocus={true}
         onFocus={() => {
-          dispatch(setConnectionsSearchParam(''));
+          dispatch(setConnectionsSearch(''));
         }}
       />
       {sortable && (
@@ -138,7 +136,6 @@ const styles = StyleSheet.create({
     letterSpacing: 0,
     padding: 0,
     alignItems: 'center',
-    // justifyContent: 'center',
   },
 });
 
